@@ -1,0 +1,55 @@
+body {
+	font-family:cairo;
+	font-size:25px;
+    background-image:url(headaches-doctor.jpg);
+    background-size:100% 100%;
+	background-repeat:no-repeat;
+}
+legend {
+
+	padding-bottom:50px;
+	font-weight: bold;
+	color:black;
+	font-size:40px;
+    margin-left:250px;
+	margin-top:150px;
+	}
+body label  {
+	margin-left:490px;
+	color:black;
+	font-family:fontawesome;
+	font-size:30px;
+    margin-left:180px;
+	}
+body input {
+	margin-left:10px;
+	font-size:20px;
+	background-color:#cccccc;
+	border-radius:4px;
+	padding-top:7px;
+	padding-bottom:7px;
+	padding-right:50px;
+	margin-top:15px;
+
+}
+body #loa {
+	text-align:center;
+	padding-top:8px;
+	padding-bottom:8px;
+	padding-right:100px;
+	padding-left: 100px;	`
+	border-radius:5px;
+	margin-top:20px;
+	margin-left:240px;
+	background-color:#fff8dc;
+}
+body #loa:hover{
+	background-color:black;
+	color:white;
+}
+img {
+	height:120px;
+	width:460px;
+	margin-top:30px;
+	margin-left:30px;
+}

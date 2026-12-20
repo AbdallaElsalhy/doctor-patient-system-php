@@ -1,0 +1,7 @@
+connect.php
+connection_db.php
+.env
+*.rar
+*.zip
+admin/uploads/*
+!admin/uploads/.gitkeep

@@ -1,0 +1,28 @@
+table, th, td {
+  font-family: cairo;
+  font-weight: bold;
+  text-align: center;
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+#del , #ac ,#ed {
+  width: 80px;
+  height: 55px;
+}
+table {
+  border-spacing: 5px;
+  width:70%;
+  background-color: #f1f1c1;
+  margin-left: 15%;
+}
+table#t01 tr:nth-child(even) {
+  background-color: #eee;
+}
+table#t01 tr:nth-child(odd) {
+  background-color: #fff;
+}
+h1{
+  text-align: center;
+  font-weight: bold;
+  font-family: cairo; 
+}
